@@ -12,7 +12,7 @@ You can also find my papers on [Google Scholar](https://scholar.google.com/citat
 ## Accepted
 
 1. **M. N. H. Shanto** and P. Ramanan. "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools." *IEEE International Conference on Big Data (BigData 2026)*, Special Session on Privacy and Security of Big Data. Accepted.  
-   [PDF](https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs/blob/main/manuscript/Natural-Language-ZK-Verification-via-Skeptical-MCP-Tools.pdf) · [Code & data](https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs)
+   [arXiv:2611.36609](https://arxiv.org/abs/2611.36609) · [Code & data](https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs)
 2. M. B. Hossain, **M. N. H. Shanto**, and S. Jahan. "A Decentralized ML-Based Framework for Service-Level DDoS Detection and Mitigation in Service Mesh Infrastructures." *41st International Conference on Information Networking (ICOIN 2027)*. Accepted.  
    [PDF](https://drive.google.com/file/d/1KdqIUXU8p5YX9Xib-yazjfmLLQQOJWKe/view?usp=sharing) · [Prototype code](https://github.com/nazrulhuda/AI-Driven-Anomaly-Detector-and-mitigation-as-a-service)
 
